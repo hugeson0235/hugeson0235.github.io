@@ -63,9 +63,12 @@
     };
   };
   const kinds = new Set(["paper", "section", "figure", "shortcut", "link", "document"]);
-  const paperNames = { agentrvos: "AgentRVOS", playground: "PLAYGROUND", ask4nv: "Ask4NV", reanchor: "ReAnchor" };
+  const paperNames = {
+    agentrvos: "AgentRVOS", playground: "PLAYGROUND", ask4nv: "Ask4NV",
+    tokenization: "Rethinking Tokenization", reanchor: "ReAnchor"
+  };
   const sectionNames = {
-    intro: "Introduction", research: "Research", experience: "Experience",
+    intro: "Introduction", news: "News", research: "Research", experience: "Experience",
     education: "Education", awards: "Honors & Awards", footer: "Footer"
   };
   const click = event => {
@@ -91,7 +94,7 @@
       try {
         const url = new URL(href, location.href);
         // Stable shortcut IDs retain their target; outbound queries/fragments are omitted.
-        if (category === "shortcut") data.destination = `#${id}`;
+        if (category === "shortcut") data.destination = url.hash || `#${id}`;
         else if (url.protocol === "https:" || url.protocol === "http:") {
           data.destination = (url.origin + url.pathname).slice(0, 500);
         }
@@ -99,7 +102,10 @@
     }
     let name = label || target;
     if (category === "shortcut") name = `Shortcut / ${paperNames[id] || sectionNames[id] || label}`;
-    else if (category === "figure") name = `${paperNames[context.paper] || context.paper} / Figure 3`;
+    else if (category === "figure") {
+      const fig = id?.match(/fig(\d+)$/)?.[1] || "3";
+      name = `${paperNames[context.paper] || context.paper} / Figure ${fig}`;
+    }
     else if (category === "paper") name = `${paperNames[context.paper] || context.paper} / Text`;
     else if (category === "section") name = `Section / ${sectionNames[context.section] || context.section}`;
     else if (category === "page") name = "Page / Background";
