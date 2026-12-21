@@ -28,6 +28,7 @@ h1{font-size:32px;font-weight:400;line-height:1.2;text-align:center;margin:4px 0
 .icon-graduation-cap{--link-icon:url('assets/icons/graduation-cap.svg')}
 .icon-github{--link-icon:url('assets/icons/github.svg')}
 .icon-linkedin{--link-icon:url('assets/icons/linkedin.svg')}
+.icon-x-twitter{--link-icon:url('assets/icons/x-twitter.svg')}
 .icon-globe{--link-icon:url('assets/icons/globe.svg')}
 .icon-book-open{--link-icon:url('assets/icons/book-open.svg')}
 .icon-file-pdf{--link-icon:url('assets/icons/file-pdf.svg')}

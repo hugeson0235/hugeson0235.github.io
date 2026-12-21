@@ -4,6 +4,8 @@ window.SITE_ANALYTICS = Object.freeze({
   "scriptUrl": "https://cloud.umami.is/script.js",
   "dashboardUrl": "https://cloud.umami.is/analytics/us/websites/91ff9691-5a7f-4756-a685-5e43f76bac8e",
   "allowedDomains": [
+    "seunghojang.com",
+    "www.seunghojang.com",
     "hugeson0235.github.io"
   ]
 });
