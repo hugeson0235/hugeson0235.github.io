@@ -1,6 +1,6 @@
 /* Adapted from https://github.com/jonbarron/jonbarron.github.io.
    Retains the original 800px layout, Lato typography, link colors,
-   circular portrait, and thumbnail-led research rows. */
+   circular portrait, and clean text-led research rows. */
 @font-face{font-family:Lato;font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/lato-regular.woff2') format('woff2')}
 @font-face{font-family:Lato;font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/lato-bold.woff2') format('woff2')}
 @font-face{font-family:Lato;font-style:italic;font-weight:400;font-display:swap;src:url('assets/fonts/lato-italic.woff2') format('woff2')}
@@ -32,16 +32,15 @@ h1{font-size:32px;font-weight:400;line-height:1.2;text-align:center;margin:4px 0
 .icon-globe{--link-icon:url('assets/icons/globe.svg')}
 .icon-book-open{--link-icon:url('assets/icons/book-open.svg')}
 .icon-file-pdf{--link-icon:url('assets/icons/file-pdf.svg')}
-.section-intro{padding:16px 20px 2px}
 h2{font-size:22px;line-height:1.25;font-weight:400;margin:0 0 12px}
-.paper{display:grid;grid-template-columns:200px minmax(0,1fr);align-items:center;gap:0;padding:16px 0;margin-bottom:8px;scroll-margin-top:24px}
-.paper-image{display:flex;align-items:center;justify-content:center;padding:4px 20px;width:200px;min-height:140px}
-.paper-image img{display:block;width:160px;height:auto;max-height:165px;object-fit:contain}
-.paper-body{padding:0 20px 0 0}
-h3{font-size:14px;font-weight:700;line-height:1.45;margin:0 0 4px}
-.authors,.venue,.paper-links{margin:0 0 3px;line-height:1.4}
+.paper{margin:0 0 18px;scroll-margin-top:24px}
+.paper:last-child{margin-bottom:8px}
+h3{font-size:14px;font-weight:700;line-height:1.45;margin:0 0 3px}
+.authors,.venue,.paper-links{margin:0 0 2px;line-height:1.45}
+.paper-links{margin-bottom:0}
 .venue{color:#535353}
 .corresponding-author{white-space:nowrap}
+sup{line-height:0}
 .text-section{padding:14px 20px 6px}
 .text-section h2{margin-bottom:15px}
 .news-list{list-style:none;padding:0;margin:0 0 6px}
@@ -70,24 +69,14 @@ footer{display:flex;justify-content:space-between;gap:16px;padding:25px 20px 0;m
   .portrait{padding:10px 20px 0;width:210px}
   .bio{padding:18px 22px 12px}
   h1{margin:0 0 20px}
-  .section-intro{padding:18px 22px 0}
-  .paper{grid-template-columns:145px minmax(0,1fr);padding:14px 0;margin-bottom:10px;align-items:start}
-  .paper-image{padding:3px 14px 0 22px;width:145px;min-height:0}
-  .paper-image img{width:109px;max-height:130px}
-  .paper-body{padding-right:22px}
   .text-section{padding:16px 22px 4px}
+  .paper{margin-bottom:16px}
   .news-list>li{grid-template-columns:1fr;gap:1px;margin-bottom:12px}
   .news-date{font-size:12px}
   .timeline>div{grid-template-columns:1fr;gap:1px;margin-bottom:16px}
   .timeline dd{text-align:left;font-size:12px}
   .timeline dd span{display:inline}
   footer{padding-left:22px;padding-right:22px;flex-direction:column;gap:5px}
-}
-@media(max-width:380px){
-  .paper{grid-template-columns:1fr;gap:10px}
-  .paper-image{width:100%;justify-content:flex-start;padding:0 22px}
-  .paper-image img{width:150px;max-height:130px}
-  .paper-body{padding:0 22px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.page{max-width:none}.skip-link{display:none}.paper{break-inside:avoid}a{color:inherit}.portrait img{width:180px;margin:auto}footer{margin-top:12px}}
