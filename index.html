@@ -25,7 +25,7 @@
   <meta name="twitter:image:alt" content="Seungho Jang — KAIRI @ COCO Lab | CS &amp; AI @ KAIST">
   <link rel="canonical" href="https://seunghojang.com/">
   <link rel="preload" href="assets/fonts/lato-regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="stylesheet.css?v=20261221-4">
+  <link rel="stylesheet" href="stylesheet.css?v=20261222-1">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -74,9 +74,9 @@
 <body>
   <a class="skip-link" data-analytics="shortcut:research" href="#research">Skip to research</a>
   <main class="page">
-    <header class="intro">
-      <div class="bio">
-        <h1>Seungho Jang</h1>
+    <header class="intro bio">
+      <div class="bio-text">
+        <h1 class="name">Seungho Jang</h1>
         <p>I'm a senior undergraduate student at <a data-analytics="link:kaist" href="https://www.kaist.ac.kr">KAIST</a>, double-majoring in Computer Science and Artificial Intelligence. I'm currently a research intern at <a data-analytics="link:coco-lab" href="https://coco-kaist.github.io/">COCO Lab</a> under the supervision of Professor <a data-analytics="link:hyunwoo-kim" href="https://hyunw.kim/">Hyunwoo Kim</a>.</p>
         <p>My research interests include reasoning and planning in language models and multimodal agents. To this end, I have studied how visual feedback supports iterative reasoning and planning in agentic pipelines such as <a data-analytics="shortcut:agentrvos" href="#agentrvos">AgentRVOS</a> and <a data-analytics="shortcut:playground" href="#playground">PLAYGROUND</a>.</p>
         <nav class="contact" aria-label="Contact and profile links">
@@ -88,12 +88,12 @@
           <span class="contact-item"><span class="contact-separator" aria-hidden="true">•</span><a class="icon-link" data-analytics="link:x" href="https://x.com/seunghojang_"><span class="link-icon icon-x-twitter" aria-hidden="true"></span>X</a></span>
         </nav>
       </div>
-      <div class="portrait">
-        <img src="assets/profile.jpg" alt="Portrait of Seungho Jang" width="256" height="256" fetchpriority="high">
+      <div class="bio-photo">
+        <a data-analytics="link:portrait" href="assets/profile.jpg"><img src="assets/profile.jpg" alt="Portrait of Seungho Jang" width="256" height="256" fetchpriority="high"></a>
       </div>
     </header>
 
-    <section id="news" class="text-section" aria-labelledby="news-heading">
+    <section id="news" class="section-header" aria-labelledby="news-heading">
       <h2 id="news-heading">News</h2>
       <ul class="news-list">
         <li>
@@ -110,46 +110,81 @@
       </ul>
     </section>
 
-    <section id="research" class="text-section" aria-labelledby="research-heading">
-      <h2 id="research-heading">Research</h2>
+    <section id="research" aria-labelledby="research-heading">
+      <div class="section-header">
+        <h2 id="research-heading">Research</h2>
+        <p>Some papers are <span class="highlight">highlighted</span>.</p>
+      </div>
 
-      <article class="paper" id="agentrvos">
-        <h3>AgentRVOS: Reasoning Over Object Tracks for Zero-Shot Referring Video Object Segmentation</h3>
-        <p class="authors">Woojeong Jin*, Jaeho Lee*, Heeseong Shin, <strong>Seungho Jang</strong>, Junhwan Heo, <span class="corresponding-author">Seungryong Kim<sup title="corresponding author">†</sup></span></p>
-        <p class="venue"><em>Preprint</em></p>
-        <p class="paper-links"><a data-analytics="document:agentrvos-pdf" href="https://arxiv.org/pdf/2603.23489">PDF</a> / <a data-analytics="link:agentrvos-project" href="https://cvlab-kaist.github.io/AgentRVOS/">Project Page</a> / <a data-analytics="link:agentrvos-arxiv" href="https://arxiv.org/abs/2603.23489">arXiv</a> / <a data-analytics="link:agentrvos-github" href="https://github.com/cvlab-kaist/AgentRVOS">GitHub</a></p>
-      </article>
+      <div class="papers">
+        <article class="paper" id="agentrvos">
+          <div class="paper-media">
+            <img src="assets/research/thumb-agentrvos.png" alt="AgentRVOS: Reasoning Over Object Tracks for Zero-Shot Referring Video Object Segmentation" width="160" height="160" loading="lazy">
+          </div>
+          <div class="paper-info">
+            <a class="papertitle" data-analytics="link:agentrvos-title" href="https://cvlab-kaist.github.io/AgentRVOS/">AgentRVOS: Reasoning Over Object Tracks for Zero-Shot Referring Video Object Segmentation</a>
+            <div class="paper-authors"><span class="author">Woojeong Jin*</span>, <span class="author">Jaeho Lee*</span>, <span class="author">Heeseong Shin</span>, <strong>Seungho Jang</strong>, <span class="author">Junhwan Heo</span>, <span class="corresponding-author">Seungryong Kim<sup title="corresponding author">†</sup></span></div>
+            <div class="paper-venue"><em>arXiv</em>, 2026</div>
+            <div class="paper-links"><a data-analytics="document:agentrvos-pdf" href="https://arxiv.org/pdf/2603.23489">PDF</a> / <a data-analytics="link:agentrvos-project" href="https://cvlab-kaist.github.io/AgentRVOS/">Project Page</a> / <a data-analytics="link:agentrvos-arxiv" href="https://arxiv.org/abs/2603.23489">arXiv</a> / <a data-analytics="link:agentrvos-github" href="https://github.com/cvlab-kaist/AgentRVOS">GitHub</a></div>
+            <p class="paper-desc">An agentic training-free pipeline pairing SAM3 mask tracks with an MLLM to reason over full object-level video evidence for referring video object segmentation.</p>
+          </div>
+        </article>
 
-      <article class="paper" id="playground">
-        <h3>PLAYGROUND: Progressive Layout Generation with Render-Grounded Planning</h3>
-        <p class="authors">Jaeho Lee, Junhwan Heo, Junghyun Park, Wonjun Moon, Eunju Yang, <strong>Seungho Jang</strong>, Seongchan Kim, <span class="corresponding-author">Seungryong Kim<sup title="corresponding author">†</sup></span></p>
-        <p class="venue"><em>ICLR 2027</em></p>
-        <p class="paper-links"><a data-analytics="document:playground-pdf" href="https://arxiv.org/pdf/2610.18865">PDF</a> / <a data-analytics="link:playground-project" href="https://cvlab-kaist.github.io/PlayGround/">Project Page</a> / <a data-analytics="link:playground-arxiv" href="https://arxiv.org/abs/2610.18865">arXiv</a> / <a data-analytics="link:playground-github" href="https://github.com/cvlab-kaist/PlayGround">GitHub</a></p>
-      </article>
+        <article class="paper highlighted" id="playground">
+          <div class="paper-media">
+            <img src="assets/research/thumb-playground.png" alt="PLAYGROUND: Progressive Layout Generation with Render-Grounded Planning" width="160" height="160" loading="lazy">
+          </div>
+          <div class="paper-info">
+            <a class="papertitle" data-analytics="link:playground-title" href="https://cvlab-kaist.github.io/PlayGround/">PLAYGROUND: Progressive Layout Generation with Render-Grounded Planning</a>
+            <div class="paper-authors"><span class="author">Jaeho Lee</span>, <span class="author">Junhwan Heo</span>, <span class="author">Junghyun Park</span>, <span class="author">Wonjun Moon</span>, <span class="author">Eunju Yang</span>, <strong>Seungho Jang</strong>, <span class="author">Seongchan Kim</span>, <span class="corresponding-author">Seungryong Kim<sup title="corresponding author">†</sup></span></div>
+            <div class="paper-venue"><em>ICLR</em>, 2027</div>
+            <div class="paper-links"><a data-analytics="document:playground-pdf" href="https://arxiv.org/pdf/2610.18865">PDF</a> / <a data-analytics="link:playground-project" href="https://cvlab-kaist.github.io/PlayGround/">Project Page</a> / <a data-analytics="link:playground-arxiv" href="https://arxiv.org/abs/2610.18865">arXiv</a> / <a data-analytics="link:playground-github" href="https://github.com/cvlab-kaist/PlayGround">GitHub</a></div>
+            <p class="paper-desc">A progressive graphic-layout framework that iteratively plans, generates, and visually verifies functional element groups directly against the rendered canvas.</p>
+          </div>
+        </article>
 
-      <article class="paper" id="ask4nv">
-        <h3>Can Learning to Answer Spatial Questions Improve Novel-View Generation?</h3>
-        <p class="authors">Jahyeok Koo, Hyeonseo Yu, <strong>Seungho Jang</strong>, Jaewoo Jung, Jiwon Kang, Seokju Cho, <span class="corresponding-author">Seungryong Kim<sup title="corresponding author">†</sup></span></p>
-        <p class="venue"><em>ICLR 2027</em></p>
-        <p class="paper-links"><a data-analytics="document:ask4nv-pdf" href="https://arxiv.org/pdf/2610.20610">PDF</a> / <a data-analytics="link:ask4nv-project" href="https://cvlab-kaist.github.io/Ask4NV/">Project Page</a> / <a data-analytics="link:ask4nv-arxiv" href="https://arxiv.org/abs/2610.20610">arXiv</a> / <a data-analytics="link:ask4nv-github" href="https://github.com/cvlab-kaist/Ask4NV">GitHub</a></p>
-      </article>
+        <article class="paper highlighted" id="ask4nv">
+          <div class="paper-media">
+            <img src="assets/research/thumb-ask4nv.png" alt="Can Learning to Answer Spatial Questions Improve Novel-View Generation?" width="160" height="160" loading="lazy">
+          </div>
+          <div class="paper-info">
+            <a class="papertitle" data-analytics="link:ask4nv-title" href="https://cvlab-kaist.github.io/Ask4NV/">Can Learning to Answer Spatial Questions Improve Novel-View Generation?</a>
+            <div class="paper-authors"><span class="author">Jahyeok Koo</span>, <span class="author">Hyeonseo Yu</span>, <strong>Seungho Jang</strong>, <span class="author">Jaewoo Jung</span>, <span class="author">Jiwon Kang</span>, <span class="author">Seokju Cho</span>, <span class="corresponding-author">Seungryong Kim<sup title="corresponding author">†</sup></span></div>
+            <div class="paper-venue"><em>ICLR</em>, 2027</div>
+            <div class="paper-links"><a data-analytics="document:ask4nv-pdf" href="https://arxiv.org/pdf/2610.20610">PDF</a> / <a data-analytics="link:ask4nv-project" href="https://cvlab-kaist.github.io/Ask4NV/">Project Page</a> / <a data-analytics="link:ask4nv-arxiv" href="https://arxiv.org/abs/2610.20610">arXiv</a> / <a data-analytics="link:ask4nv-github" href="https://github.com/cvlab-kaist/Ask4NV">GitHub</a></div>
+            <p class="paper-desc">Shows that jointly training 3D spatial question answering and novel-view generation in a unified multimodal model improves visual fidelity and cross-view geometric consistency.</p>
+          </div>
+        </article>
 
-      <article class="paper" id="tokenization">
-        <h3>Rethinking Tokenization for Discrete Diffusion Language Models</h3>
-        <p class="authors">Sanghyun Lee, Jaeho Lee, Jiho Park, Wonjin Nam, <strong>Seungho Jang</strong>, Jaewoon Lee, <span class="corresponding-author">Seungryong Kim<sup title="corresponding author">†</sup></span></p>
-        <p class="venue"><em>ICLR 2027</em></p>
-        <p class="paper-links"><a data-analytics="document:tokenization-pdf" href="https://arxiv.org/pdf/2612.33198">PDF</a> / <a data-analytics="link:tokenization-arxiv" href="https://arxiv.org/abs/2612.33198">arXiv</a></p>
-      </article>
+        <article class="paper highlighted" id="tokenization">
+          <div class="paper-media">
+            <img src="assets/research/thumb-tokenization.png" alt="Rethinking Tokenization for Discrete Diffusion Language Models" width="160" height="160" loading="lazy">
+          </div>
+          <div class="paper-info">
+            <a class="papertitle" data-analytics="link:tokenization-title" href="https://arxiv.org/abs/2612.33198">Rethinking Tokenization for Discrete Diffusion Language Models</a>
+            <div class="paper-authors"><span class="author">Sanghyun Lee</span>, <span class="author">Jaeho Lee</span>, <span class="author">Jiho Park</span>, <span class="author">Wonjin Nam</span>, <strong>Seungho Jang</strong>, <span class="author">Jaewoon Lee</span>, <span class="corresponding-author">Seungryong Kim<sup title="corresponding author">†</sup></span></div>
+            <div class="paper-venue"><em>ICLR</em>, 2027</div>
+            <div class="paper-links"><a data-analytics="document:tokenization-pdf" href="https://arxiv.org/pdf/2612.33198">PDF</a> / <a data-analytics="link:tokenization-arxiv" href="https://arxiv.org/abs/2612.33198">arXiv</a></div>
+            <p class="paper-desc">Decomposes parallel factorization error in discrete diffusion language models by interaction order and introduces a WPMI merge criterion tailored to parallel decoding.</p>
+          </div>
+        </article>
 
-      <article class="paper" id="reanchor">
-        <h3>ReAnchor: Reusing Rejected Verifier States for Diffusion Drafting</h3>
-        <p class="authors">Sanghyun Lee*, Wonjin Nam*, <strong>Seungho Jang</strong>, Jaeho Lee, Jiho Park, Jaewoon Lee, <span class="corresponding-author">Seungryong Kim<sup title="corresponding author">†</sup></span></p>
-        <p class="venue"><em>Preprint</em></p>
-        <p class="paper-links"><a data-analytics="document:reanchor-pdf" href="https://arxiv.org/pdf/2610.26531">PDF</a> / <a data-analytics="link:reanchor-arxiv" href="https://arxiv.org/abs/2610.26531">arXiv</a></p>
-      </article>
+        <article class="paper" id="reanchor">
+          <div class="paper-media">
+            <img src="assets/research/thumb-reanchor.png" alt="ReAnchor: Reusing Rejected Verifier States for Diffusion Drafting" width="160" height="160" loading="lazy">
+          </div>
+          <div class="paper-info">
+            <a class="papertitle" data-analytics="link:reanchor-title" href="https://arxiv.org/abs/2610.26531">ReAnchor: Reusing Rejected Verifier States for Diffusion Drafting</a>
+            <div class="paper-authors"><span class="author">Sanghyun Lee*</span>, <span class="author">Wonjin Nam*</span>, <strong>Seungho Jang</strong>, <span class="author">Jaeho Lee</span>, <span class="author">Jiho Park</span>, <span class="author">Jaewoon Lee</span>, <span class="corresponding-author">Seungryong Kim<sup title="corresponding author">†</sup></span></div>
+            <div class="paper-venue"><em>arXiv</em>, 2026</div>
+            <div class="paper-links"><a data-analytics="document:reanchor-pdf" href="https://arxiv.org/pdf/2610.26531">PDF</a> / <a data-analytics="link:reanchor-arxiv" href="https://arxiv.org/abs/2610.26531">arXiv</a></div>
+            <p class="paper-desc">A training-free speculative decoding method that reuses discarded verifier hidden states to reanchor block diffusion drafters and generate longer parallel drafts.</p>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section id="experience" class="text-section" aria-labelledby="experience-heading">
+    <section id="experience" class="section-header" aria-labelledby="experience-heading">
       <h2 id="experience-heading">Experience</h2>
       <dl class="timeline">
         <div><dt>KAIST Computation &amp; Cognition Lab<span>Research Intern</span></dt><dd>Dec 2026 – present</dd></div>
@@ -157,7 +192,7 @@
       </dl>
     </section>
 
-    <section id="education" class="text-section" aria-labelledby="education-heading">
+    <section id="education" class="section-header" aria-labelledby="education-heading">
       <h2 id="education-heading">Education</h2>
       <dl class="timeline">
         <div><dt>KAIST <span>B.S. in Computer Science &amp; Artificial Intelligence</span></dt><dd>Mar 2021 – Aug 2027</dd></div>
@@ -165,7 +200,7 @@
       </dl>
     </section>
 
-    <section id="awards" class="text-section" aria-labelledby="awards-heading">
+    <section id="awards" class="section-header" aria-labelledby="awards-heading">
       <h2 id="awards-heading">Honors &amp; Awards</h2>
       <dl class="timeline">
         <div><dt>KAIST XR·AI Hackathon Grand Prize<span>KAIST</span></dt><dd>Nov 2026</dd></div>
@@ -176,7 +211,7 @@
       </dl>
     </section>
 
-    <footer>
+    <footer class="site-footer">
       <span>Updated December 2026</span>
       <span>Website template by <a data-analytics="link:jon-barron" href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a></span>
     </footer>
