@@ -241,7 +241,7 @@ sup {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  margin: 6px 0 8px;
+  margin: 14px 0 8px;
 }
 
 .paper {
@@ -329,10 +329,14 @@ sup {
   color: var(--text);
 }
 
-.timeline dt span {
+.timeline dt > span {
   display: block;
   font-weight: 400;
   color: var(--text);
+}
+
+.timeline-links {
+  color: var(--text-muted);
 }
 
 .timeline dd {
