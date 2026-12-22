@@ -329,14 +329,10 @@ sup {
   color: var(--text);
 }
 
-.timeline dt > span {
+.timeline dt span {
   display: block;
   font-weight: 400;
   color: var(--text);
-}
-
-.timeline-links {
-  color: var(--text-muted);
 }
 
 .timeline dd {
